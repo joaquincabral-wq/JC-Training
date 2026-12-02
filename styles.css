@@ -24,3 +24,6 @@
 .weekinlineeditor:empty{display:none}
 .weekinlineeditor .addform{margin:7px 0 4px;padding:12px}
 @media(max-width:390px){.weekactions button{padding:6px}.weekcompact{font-size:.72rem}}
+
+/* Cardio al final: sección opcional e independiente */
+.cardio-block{margin-top:20px}.cardio-block label{display:block;margin:12px 0 5px;font-size:.9rem}.cardio-block input,.cardio-block select,.cardio-block textarea{width:100%;box-sizing:border-box}.cardio-clock{font-size:2rem;font-weight:700;text-align:center;padding:12px}.cardio-block .row{display:flex;gap:6px;flex-wrap:wrap}.cardio-block .row button{flex:1;min-width:85px}
