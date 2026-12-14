@@ -28,3 +28,10 @@ V1.7: Curl femoral permite elegir sentado (preferente) o tumbado durante la sesi
 V1.8: Lunes se sustituye press convergente horizontal por press de banca plano con barra (3 x 6-8, objetivo 8 en registro, RIR 2, 180 s); se mantiene press inclinado mancuernas. Jueves conserva press plano mancuernas y press inclinado convergente. Aumentan cinco series semanales: laterales lunes, remo martes, jalón jueves, curl martillo y tríceps cuerda viernes. Mantiene claves de almacenamiento e historial. No se migran los registros del antiguo press convergente al nuevo ejercicio: son ejercicios distintos.
 
 V1.9.0: rutina 5 días (empuje, tracción, pierna A, torso, pierna B), series y repeticiones cerradas; crunch en polea martes, flexión lateral en polea jueves, elevación de rodillas viernes; eliminado Pallof de la rutina. Descanso o carrera suave opcional fin de semana. Se conservan claves localStorage y funciones de registro. La app no se publica automáticamente.
+
+V1.16.0 · RUMANO Y PROGRESIÓN
+- Viernes: peso muerto rumano con mancuernas 3×10, descanso 120 s, RIR 3+ inicialmente, en lugar de la prensa de 3×12. Solo con visto bueno profesional por antecedente lumbar; sin progresar la carga hasta verificar tolerancia. Suspender si aparecen síntomas. Técnica en su ficha.
+- Planes guardados: se sustituye solo la entrada exacta de la antigua prensa del viernes en la planificación permanente y puntual futura sin registrar. Si tu viernes estaba modificado de otra forma, se respeta; puedes usar Editar para adaptar. No se borran ni reutilizan pesos de prensa ni historial. 
+- Doble progresión: RIR 2 compuestos, 1 aislados y 1–2 abdomen; rangos orientativos y recomendación según registro. No se cambian cargas de forma automática. Revisar necesidad de descarga cada 6–8 semanas.
+- Guía de seguridad: https://www.nhs.uk/live-well/exercise/exercises-sciatica-problems/
+- Se mantienen los datos locales si se publica en la misma dirección/origen de la app.
